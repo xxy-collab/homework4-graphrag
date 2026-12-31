@@ -1,0 +1,206 @@
+[
+  {
+    "q": "比亚迪和宁德时代有哪些共同概念？",
+    "elapsed": 95.9,
+    "answer": "比亚迪、宁德时代的共同概念是储能。",
+    "codes": [
+      "002594",
+      "300750"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 1091 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "比亚迪（002594）位于广东·深圳市，所属行业为制造业，于2011-06-30在深交所主板上市。"
+      },
+      {
+        "title": "比亚迪2025年年度报告 · 第 26 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-28/f5cdbdbf-b138-4e83-8c6d-5a7eecb9e670.PDF#page=26",
+        "evidence": "比亚迪发布电动客车平台，披露沙特电网侧储能项目已开始交付。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 2192 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "宁德时代（300750）位于福建·宁德市，所属行业为制造业，于2018-06-11在深交所创业板上市。"
+      },
+      {
+        "title": "宁德时代2025年年度报告 · 第 22 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-10/f019f96b-b960-410b-b88f-08838a36d81b.PDF#page=22",
+        "evidence": "宁德时代披露储能电池销售和储能系统交付，并建设巧克力换电站。"
+      }
+    ],
+    "cypher": [
+      "MATCH (a:Company {uid:\"002594\"})-[:INVOLVES]->(t:Theme)<-[:INVOLVES]-(b:Company {uid:\"300750\"}) RETURN t.name AS name",
+      "MATCH (c:Company {uid:\"002594\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002594\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002594\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002594\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300750\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300750\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300750\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300750\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "Qwen2.5 3B",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 2,
+    "explanation": "比亚迪和宁德时代的共同概念是储能，这从宁德时代披露的储能电池销售和储能系统交付中可以体现。"
+  },
+  {
+    "q": "阳光电源和光伏有什么关联？",
+    "elapsed": 114.3,
+    "answer": "匹配 1 家公司，包括阳光电源。概念条件为光伏。",
+    "codes": [
+      "300274"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 1747 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "阳光电源（300274）位于安徽·合肥市，所属行业为制造业，于2011-11-02在深交所创业板上市。"
+      },
+      {
+        "title": "阳光电源2025年年度报告 · 第 12 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-01/81f0821a-02a0-447f-ac41-73f0805ba1b1.PDF#page=12",
+        "evidence": "阳光电源经营光伏逆变器、储能系统、风电变流产品、新能源汽车电控和充电设备。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company)-[:INVOLVES]->(t:Theme {uid:\"光伏\"}) RETURN c.uid AS code",
+      "MATCH (c:Company {uid:\"300274\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300274\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300274\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300274\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "Qwen2.5 3B",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1,
+    "explanation": "阳光电源主要从事光伏逆变器、储能系统、风电变流产品、新能源汽车电控和充电设备的经营，因此与光伏行业有密切关联。"
+  },
+  {
+    "q": "哪些公司涉及储能？",
+    "elapsed": 92.1,
+    "answer": "匹配 7 家公司，包括国轩高科、比亚迪、英维克、欣旺达、阳光电源、先导智能、宁德时代。概念条件为储能。",
+    "codes": [
+      "002074",
+      "002594",
+      "002837",
+      "300207",
+      "300274",
+      "300450",
+      "300750"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 604 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "国轩高科（002074）位于安徽·合肥市，所属行业为制造业，于2006-10-18在深交所主板上市。"
+      },
+      {
+        "title": "国轩高科2025年年度报告 · 第 10 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-29/24ee6bf9-6daa-4f4f-ae46-12dfbe099287.pdf#page=10",
+        "evidence": "国轩高科开展动力电池系统、储能电池系统的研发、生产和销售。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1091 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "比亚迪（002594）位于广东·深圳市，所属行业为制造业，于2011-06-30在深交所主板上市。"
+      },
+      {
+        "title": "比亚迪2025年年度报告 · 第 26 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-28/f5cdbdbf-b138-4e83-8c6d-5a7eecb9e670.PDF#page=26",
+        "evidence": "比亚迪发布电动客车平台，披露沙特电网侧储能项目已开始交付。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1304 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "英维克（002837）位于广东·深圳市，所属行业为制造业，于2016-12-29在深交所主板上市。"
+      },
+      {
+        "title": "英维克2025年年度报告摘要 · 第 1 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-21/0f8fcf0d-8bb2-4417-a154-8fc52972e1a9.PDF#page=1",
+        "evidence": "英维克面向数据中心、储能系统、工业自动化与充电桩提供散热和温控方案。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1684 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "欣旺达（300207）位于广东·深圳市，所属行业为制造业，于2011-04-21在深交所创业板上市。"
+      },
+      {
+        "title": "欣旺达2025年年度报告摘要 · 第 2 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-24/689201e6-9be3-46f8-8fff-d69064e3292c.PDF#page=2",
+        "evidence": "欣旺达展示聚合物固态电芯、航空动力电池、工商业储能柜等产品。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1747 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "阳光电源（300274）位于安徽·合肥市，所属行业为制造业，于2011-11-02在深交所创业板上市。"
+      },
+      {
+        "title": "阳光电源2025年年度报告 · 第 12 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-01/81f0821a-02a0-447f-ac41-73f0805ba1b1.PDF#page=12",
+        "evidence": "阳光电源经营光伏逆变器、储能系统、风电变流产品、新能源汽车电控和充电设备。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1905 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "先导智能（300450）位于江苏·无锡市，所属行业为制造业，于2015-05-18在深交所创业板上市。"
+      },
+      {
+        "title": "先导智能2025年年度报告 · 第 10 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-31/755ba159-8524-4374-912b-1f00b6e3d794.PDF?n=%E5%85%88%E5%AF%BC%E6%99%BA%E8%83%BD%EF%BC%9A2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.PDF#page=10",
+        "evidence": "先导智能提供动力电池和储能电池的生产检测装备及整线智能制造方案。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 2192 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "宁德时代（300750）位于福建·宁德市，所属行业为制造业，于2018-06-11在深交所创业板上市。"
+      },
+      {
+        "title": "宁德时代2025年年度报告 · 第 22 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-10/f019f96b-b960-410b-b88f-08838a36d81b.PDF#page=22",
+        "evidence": "宁德时代披露储能电池销售和储能系统交付，并建设巧克力换电站。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company)-[:INVOLVES]->(t:Theme {uid:\"储能\"}) RETURN c.uid AS code",
+      "MATCH (c:Company {uid:\"002074\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002074\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002074\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002074\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"002594\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002594\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002594\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002594\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"002837\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002837\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002837\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002837\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300207\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300207\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300207\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300207\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300274\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300274\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300274\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300274\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300450\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300450\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300450\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300450\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300750\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300750\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300750\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300750\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "Qwen2.5 3B",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 7,
+    "explanation": "国轩高科和比亚迪涉及储能领域，国轩高科主要从事动力电池系统、储能电池系统的研发、生产和销售。"
+  }
+]

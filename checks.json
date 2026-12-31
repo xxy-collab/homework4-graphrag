@@ -1,0 +1,202 @@
+{
+  "engine": "TuGraph",
+  "examples": [
+    {
+      "cypher": "MATCH (c:Company {uid:\"002594\"}) RETURN c.name AS company,c.listed AS listed;",
+      "rows": 1,
+      "sample": [
+        {
+          "company": "比亚迪",
+          "listed": "2011-06-30"
+        }
+      ]
+    },
+    {
+      "cypher": "MATCH (c:Company)-[:IN_SECTOR]->(i:Industry) RETURN i.name AS industry,count(c) AS amount;",
+      "rows": 19,
+      "sample": [
+        {
+          "industry": "信息技术",
+          "amount": 256
+        },
+        {
+          "industry": "居民服务",
+          "amount": 1
+        },
+        {
+          "industry": "运输仓储",
+          "amount": 36
+        }
+      ]
+    },
+    {
+      "cypher": "MATCH (c:Company)-[:ON_BOARD]->(b:Board) RETURN b.name AS board,count(c) AS amount;",
+      "rows": 2,
+      "sample": [
+        {
+          "board": "主板",
+          "amount": 1493
+        },
+        {
+          "board": "创业板",
+          "amount": 1413
+        }
+      ]
+    },
+    {
+      "cypher": "MATCH (c:Company)-[:INVOLVES]->(t:Theme {uid:\"储能\"}) RETURN c.name AS company;",
+      "rows": 7,
+      "sample": [
+        {
+          "company": "国轩高科"
+        },
+        {
+          "company": "比亚迪"
+        },
+        {
+          "company": "英维克"
+        }
+      ]
+    },
+    {
+      "cypher": "MATCH (c:Company)-[:DISCLOSES]->(d:Report) RETURN c.name AS company,d.url AS url;",
+      "rows": 17,
+      "sample": [
+        {
+          "company": "美的集团",
+          "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-31/e0e9a792-05da-42dd-bbb9-04768cabf358.PDF#page=2"
+        },
+        {
+          "company": "长安汽车",
+          "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-11/f1c1a8b7-8a93-425e-ab35-9d7e1f449533.PDF#page=2"
+        },
+        {
+          "company": "大族激光",
+          "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-17/8e8d98a6-1a76-49bd-a335-81cc5df9c2f8.PDF#page=17"
+        }
+      ]
+    },
+    {
+      "cypher": "MATCH (c:Company)-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region {uid:\"安徽\"}) RETURN c.name AS company,l.name AS city;",
+      "rows": 94,
+      "sample": [
+        {
+          "company": "丰原药业",
+          "city": "芜湖市"
+        },
+        {
+          "company": "海螺新材",
+          "city": "芜湖市"
+        },
+        {
+          "company": "三联锻造",
+          "city": "芜湖市"
+        }
+      ]
+    },
+    {
+      "cypher": "MATCH (c:Company {uid:\"300750\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN t.name AS theme,d.evidence AS evidence;",
+      "rows": 2,
+      "sample": [
+        {
+          "theme": "储能",
+          "evidence": "宁德时代披露储能电池销售和储能系统交付，并建设巧克力换电站。"
+        },
+        {
+          "theme": "换电",
+          "evidence": "宁德时代披露储能电池销售和储能系统交付，并建设巧克力换电站。"
+        }
+      ]
+    },
+    {
+      "cypher": "MATCH (a:Company {uid:\"002594\"})-[:INVOLVES]->(t:Theme)<-[:INVOLVES]-(b:Company {uid:\"300750\"}) RETURN t.name AS common;",
+      "rows": 1,
+      "sample": [
+        {
+          "common": "储能"
+        }
+      ]
+    },
+    {
+      "cypher": "MATCH (t:Theme {uid:\"储能\"})<-[:INVOLVES]-(c:Company)-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN c.name AS company,p.name AS region;",
+      "rows": 7,
+      "sample": [
+        {
+          "company": "国轩高科",
+          "region": "安徽"
+        },
+        {
+          "company": "比亚迪",
+          "region": "广东"
+        },
+        {
+          "company": "英维克",
+          "region": "广东"
+        }
+      ]
+    },
+    {
+      "cypher": "MATCH (i:Industry)<-[:IN_SECTOR]-(c:Company)-[:INVOLVES]->(t:Theme {uid:\"机器人\"}) RETURN i.name AS industry,c.name AS company;",
+      "rows": 5,
+      "sample": [
+        {
+          "industry": "制造业",
+          "company": "美的集团"
+        },
+        {
+          "industry": "制造业",
+          "company": "三花智控"
+        },
+        {
+          "industry": "制造业",
+          "company": "大华股份"
+        }
+      ]
+    },
+    {
+      "cypher": "MATCH (b:Board)<-[:ON_BOARD]-(c:Company)-[:DISCLOSES]->(d:Report) RETURN b.name AS board,count(d) AS amount;",
+      "rows": 2,
+      "sample": [
+        {
+          "board": "创业板",
+          "amount": 7
+        },
+        {
+          "board": "主板",
+          "amount": 10
+        }
+      ]
+    },
+    {
+      "cypher": "MATCH (a:Theme {uid:\"动力电池\"})<-[:INVOLVES]-(c:Company)-[:INVOLVES]->(b:Theme {uid:\"储能\"}) RETURN c.name AS company;",
+      "rows": 3,
+      "sample": [
+        {
+          "company": "国轩高科"
+        },
+        {
+          "company": "欣旺达"
+        },
+        {
+          "company": "先导智能"
+        }
+      ]
+    }
+  ],
+  "conflict": {
+    "answer": "当前证据不足。公司属性存在冲突，请复核快照。",
+    "codes": [],
+    "refs": [],
+    "cypher": [
+      "MATCH (c:Company {uid:\"002594\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002594\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002594\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board"
+    ],
+    "alerts": [
+      "图数据库与清单不一致，已停止引用。"
+    ],
+    "model": "拒答",
+    "reason": "公司属性存在冲突，请复核快照。",
+    "engine": "测试夹具"
+  }
+}

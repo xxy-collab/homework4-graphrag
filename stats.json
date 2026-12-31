@@ -1,0 +1,21 @@
+{
+  "vertices": {
+    "Company": 2906,
+    "Report": 17,
+    "Industry": 19,
+    "Board": 2,
+    "City": 248,
+    "Region": 32,
+    "Theme": 18
+  },
+  "edges": {
+    "IN_SECTOR": 2906,
+    "ON_BOARD": 2906,
+    "LOCATED": 2906,
+    "IN_REGION": 248,
+    "DISCLOSES": 17,
+    "COVERS": 44,
+    "INVOLVES": 44
+  },
+  "sha256": "f8bb3f2e2eaa81341847cb76b27b3249a7064de63eb879fb12cefd1ad5c8527d"
+}

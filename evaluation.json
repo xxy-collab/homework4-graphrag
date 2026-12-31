@@ -1,0 +1,2219 @@
+[
+  {
+    "kind": "基础",
+    "q": "比亚迪位于哪个城市",
+    "expect": "深圳市",
+    "passed": true,
+    "seconds": 0.42,
+    "answer": "比亚迪（002594）位于广东·深圳市，所属行业为制造业，于2011-06-30在深交所主板上市。已核验的概念有储能、新能源汽车。",
+    "codes": [
+      "002594"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 1091 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "比亚迪（002594）位于广东·深圳市，所属行业为制造业，于2011-06-30在深交所主板上市。"
+      },
+      {
+        "title": "比亚迪2025年年度报告 · 第 26 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-28/f5cdbdbf-b138-4e83-8c6d-5a7eecb9e670.PDF#page=26",
+        "evidence": "比亚迪发布电动客车平台，披露沙特电网侧储能项目已开始交付。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company {uid:\"002594\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002594\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002594\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002594\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1
+  },
+  {
+    "kind": "基础",
+    "q": "比亚迪在哪个上市板块",
+    "expect": "主板",
+    "passed": true,
+    "seconds": 0.39,
+    "answer": "比亚迪（002594）位于广东·深圳市，所属行业为制造业，于2011-06-30在深交所主板上市。已核验的概念有储能、新能源汽车。",
+    "codes": [
+      "002594"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 1091 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "比亚迪（002594）位于广东·深圳市，所属行业为制造业，于2011-06-30在深交所主板上市。"
+      },
+      {
+        "title": "比亚迪2025年年度报告 · 第 26 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-28/f5cdbdbf-b138-4e83-8c6d-5a7eecb9e670.PDF#page=26",
+        "evidence": "比亚迪发布电动客车平台，披露沙特电网侧储能项目已开始交付。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company {uid:\"002594\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002594\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002594\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002594\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1
+  },
+  {
+    "kind": "基础",
+    "q": "宁德时代位于哪个城市",
+    "expect": "宁德市",
+    "passed": true,
+    "seconds": 0.26,
+    "answer": "宁德时代（300750）位于福建·宁德市，所属行业为制造业，于2018-06-11在深交所创业板上市。已核验的概念有储能、换电。",
+    "codes": [
+      "300750"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 2192 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "宁德时代（300750）位于福建·宁德市，所属行业为制造业，于2018-06-11在深交所创业板上市。"
+      },
+      {
+        "title": "宁德时代2025年年度报告 · 第 22 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-10/f019f96b-b960-410b-b88f-08838a36d81b.PDF#page=22",
+        "evidence": "宁德时代披露储能电池销售和储能系统交付，并建设巧克力换电站。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company {uid:\"300750\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300750\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300750\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300750\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1
+  },
+  {
+    "kind": "基础",
+    "q": "宁德时代在哪个上市板块",
+    "expect": "创业板",
+    "passed": true,
+    "seconds": 0.37,
+    "answer": "宁德时代（300750）位于福建·宁德市，所属行业为制造业，于2018-06-11在深交所创业板上市。已核验的概念有储能、换电。",
+    "codes": [
+      "300750"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 2192 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "宁德时代（300750）位于福建·宁德市，所属行业为制造业，于2018-06-11在深交所创业板上市。"
+      },
+      {
+        "title": "宁德时代2025年年度报告 · 第 22 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-10/f019f96b-b960-410b-b88f-08838a36d81b.PDF#page=22",
+        "evidence": "宁德时代披露储能电池销售和储能系统交付，并建设巧克力换电站。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company {uid:\"300750\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300750\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300750\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300750\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1
+  },
+  {
+    "kind": "基础",
+    "q": "科大讯飞位于哪个城市",
+    "expect": "合肥市",
+    "passed": true,
+    "seconds": 0.54,
+    "answer": "科大讯飞（002230）位于安徽·合肥市，所属行业为信息技术，于2008-05-12在深交所主板上市。已核验的概念有人工智能、大模型。",
+    "codes": [
+      "002230"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 753 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "科大讯飞（002230）位于安徽·合肥市，所属行业为信息技术，于2008-05-12在深交所主板上市。"
+      },
+      {
+        "title": "科大讯飞2025年年度报告 · 第 18 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-29/6982b351-77aa-4dc6-93df-4f4d3fe4e9bd.PDF#page=18",
+        "evidence": "科大讯飞以星火大模型向金融、汽车等企业提供人工智能应用方案。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company {uid:\"002230\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002230\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002230\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002230\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1
+  },
+  {
+    "kind": "基础",
+    "q": "科大讯飞在哪个上市板块",
+    "expect": "主板",
+    "passed": true,
+    "seconds": 0.36,
+    "answer": "科大讯飞（002230）位于安徽·合肥市，所属行业为信息技术，于2008-05-12在深交所主板上市。已核验的概念有人工智能、大模型。",
+    "codes": [
+      "002230"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 753 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "科大讯飞（002230）位于安徽·合肥市，所属行业为信息技术，于2008-05-12在深交所主板上市。"
+      },
+      {
+        "title": "科大讯飞2025年年度报告 · 第 18 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-29/6982b351-77aa-4dc6-93df-4f4d3fe4e9bd.PDF#page=18",
+        "evidence": "科大讯飞以星火大模型向金融、汽车等企业提供人工智能应用方案。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company {uid:\"002230\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002230\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002230\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002230\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1
+  },
+  {
+    "kind": "基础",
+    "q": "阳光电源位于哪个城市",
+    "expect": "合肥市",
+    "passed": true,
+    "seconds": 0.28,
+    "answer": "阳光电源（300274）位于安徽·合肥市，所属行业为制造业，于2011-11-02在深交所创业板上市。已核验的概念有储能、充电设施、光伏、新能源汽车、风电。",
+    "codes": [
+      "300274"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 1747 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "阳光电源（300274）位于安徽·合肥市，所属行业为制造业，于2011-11-02在深交所创业板上市。"
+      },
+      {
+        "title": "阳光电源2025年年度报告 · 第 12 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-01/81f0821a-02a0-447f-ac41-73f0805ba1b1.PDF#page=12",
+        "evidence": "阳光电源经营光伏逆变器、储能系统、风电变流产品、新能源汽车电控和充电设备。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company {uid:\"300274\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300274\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300274\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300274\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1
+  },
+  {
+    "kind": "基础",
+    "q": "阳光电源在哪个上市板块",
+    "expect": "创业板",
+    "passed": true,
+    "seconds": 0.19,
+    "answer": "阳光电源（300274）位于安徽·合肥市，所属行业为制造业，于2011-11-02在深交所创业板上市。已核验的概念有储能、充电设施、光伏、新能源汽车、风电。",
+    "codes": [
+      "300274"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 1747 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "阳光电源（300274）位于安徽·合肥市，所属行业为制造业，于2011-11-02在深交所创业板上市。"
+      },
+      {
+        "title": "阳光电源2025年年度报告 · 第 12 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-01/81f0821a-02a0-447f-ac41-73f0805ba1b1.PDF#page=12",
+        "evidence": "阳光电源经营光伏逆变器、储能系统、风电变流产品、新能源汽车电控和充电设备。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company {uid:\"300274\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300274\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300274\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300274\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1
+  },
+  {
+    "kind": "基础",
+    "q": "美的集团位于哪个城市",
+    "expect": "佛山市",
+    "passed": true,
+    "seconds": 0.16,
+    "answer": "美的集团（000333）位于广东·佛山市，所属行业为制造业，于2013-09-18在深交所主板上市。已核验的概念有工业自动化、机器人。",
+    "codes": [
+      "000333"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 63 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "美的集团（000333）位于广东·佛山市，所属行业为制造业，于2013-09-18在深交所主板上市。"
+      },
+      {
+        "title": "美的集团2025年年度报告摘要 · 第 2 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-31/e0e9a792-05da-42dd-bbb9-04768cabf358.PDF#page=2",
+        "evidence": "美的集团披露机器人与自动化业务。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company {uid:\"000333\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"000333\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"000333\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"000333\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1
+  },
+  {
+    "kind": "基础",
+    "q": "美的集团在哪个上市板块",
+    "expect": "主板",
+    "passed": true,
+    "seconds": 0.22,
+    "answer": "美的集团（000333）位于广东·佛山市，所属行业为制造业，于2013-09-18在深交所主板上市。已核验的概念有工业自动化、机器人。",
+    "codes": [
+      "000333"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 63 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "美的集团（000333）位于广东·佛山市，所属行业为制造业，于2013-09-18在深交所主板上市。"
+      },
+      {
+        "title": "美的集团2025年年度报告摘要 · 第 2 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-31/e0e9a792-05da-42dd-bbb9-04768cabf358.PDF#page=2",
+        "evidence": "美的集团披露机器人与自动化业务。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company {uid:\"000333\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"000333\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"000333\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"000333\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1
+  },
+  {
+    "kind": "基础",
+    "q": "长安汽车位于哪个城市",
+    "expect": "重庆市",
+    "passed": true,
+    "seconds": 0.44,
+    "answer": "长安汽车（000625）位于重庆·重庆市，所属行业为制造业，于1997-06-10在深交所主板上市。已核验的概念有换电、新能源汽车、智能驾驶。",
+    "codes": [
+      "000625"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 176 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "长安汽车（000625）位于重庆·重庆市，所属行业为制造业，于1997-06-10在深交所主板上市。"
+      },
+      {
+        "title": "长安汽车2025年年度报告摘要 · 第 2 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-11/f1c1a8b7-8a93-425e-ab35-9d7e1f449533.PDF#page=2",
+        "evidence": "长安汽车发展智能网联新能源汽车，并布局智能驾驶和换电服务。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company {uid:\"000625\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"000625\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"000625\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"000625\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1
+  },
+  {
+    "kind": "基础",
+    "q": "长安汽车在哪个上市板块",
+    "expect": "主板",
+    "passed": true,
+    "seconds": 0.3,
+    "answer": "长安汽车（000625）位于重庆·重庆市，所属行业为制造业，于1997-06-10在深交所主板上市。已核验的概念有换电、新能源汽车、智能驾驶。",
+    "codes": [
+      "000625"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 176 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "长安汽车（000625）位于重庆·重庆市，所属行业为制造业，于1997-06-10在深交所主板上市。"
+      },
+      {
+        "title": "长安汽车2025年年度报告摘要 · 第 2 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-11/f1c1a8b7-8a93-425e-ab35-9d7e1f449533.PDF#page=2",
+        "evidence": "长安汽车发展智能网联新能源汽车，并布局智能驾驶和换电服务。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company {uid:\"000625\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"000625\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"000625\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"000625\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1
+  },
+  {
+    "kind": "基础",
+    "q": "海康威视位于哪个城市",
+    "expect": "杭州市",
+    "passed": true,
+    "seconds": 0.24,
+    "answer": "海康威视（002415）位于浙江·杭州市，所属行业为制造业，于2010-05-28在深交所主板上市。已核验的概念有人工智能、机器人、机器视觉。",
+    "codes": [
+      "002415"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 927 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "海康威视（002415）位于浙江·杭州市，所属行业为制造业，于2010-05-28在深交所主板上市。"
+      },
+      {
+        "title": "海康威视2025年年度报告 · 第 53 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-18/982c4407-83a0-4334-b5c2-b079590ff1ad.PDF#page=53",
+        "evidence": "海康威视在创新业务中披露海康机器人以人工智能等技术开发机器视觉和移动机器人产品。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company {uid:\"002415\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002415\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002415\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002415\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1
+  },
+  {
+    "kind": "基础",
+    "q": "海康威视在哪个上市板块",
+    "expect": "主板",
+    "passed": true,
+    "seconds": 0.18,
+    "answer": "海康威视（002415）位于浙江·杭州市，所属行业为制造业，于2010-05-28在深交所主板上市。已核验的概念有人工智能、机器人、机器视觉。",
+    "codes": [
+      "002415"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 927 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "海康威视（002415）位于浙江·杭州市，所属行业为制造业，于2010-05-28在深交所主板上市。"
+      },
+      {
+        "title": "海康威视2025年年度报告 · 第 53 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-18/982c4407-83a0-4334-b5c2-b079590ff1ad.PDF#page=53",
+        "evidence": "海康威视在创新业务中披露海康机器人以人工智能等技术开发机器视觉和移动机器人产品。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company {uid:\"002415\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002415\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002415\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002415\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1
+  },
+  {
+    "kind": "基础",
+    "q": "平安银行位于哪个城市",
+    "expect": "深圳市",
+    "passed": true,
+    "seconds": 0.2,
+    "answer": "平安银行（000001）位于广东·深圳市，所属行业为金融业，于1991-04-03在深交所主板上市。",
+    "codes": [
+      "000001"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 2 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "平安银行（000001）位于广东·深圳市，所属行业为金融业，于1991-04-03在深交所主板上市。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company {uid:\"000001\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"000001\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"000001\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"000001\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1
+  },
+  {
+    "kind": "基础",
+    "q": "平安银行在哪个上市板块",
+    "expect": "主板",
+    "passed": true,
+    "seconds": 0.32,
+    "answer": "平安银行（000001）位于广东·深圳市，所属行业为金融业，于1991-04-03在深交所主板上市。",
+    "codes": [
+      "000001"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 2 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "平安银行（000001）位于广东·深圳市，所属行业为金融业，于1991-04-03在深交所主板上市。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company {uid:\"000001\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"000001\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"000001\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"000001\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1
+  },
+  {
+    "kind": "基础",
+    "q": "汇川技术位于哪个城市",
+    "expect": "深圳市",
+    "passed": true,
+    "seconds": 0.25,
+    "answer": "汇川技术（300124）位于广东·深圳市，所属行业为制造业，于2010-09-28在深交所创业板上市。已核验的概念有新能源汽车、机器人、机器视觉。",
+    "codes": [
+      "300124"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 1605 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "汇川技术（300124）位于广东·深圳市，所属行业为制造业，于2010-09-28在深交所创业板上市。"
+      },
+      {
+        "title": "汇川技术2025年年度报告 · 第 15 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-28/e297dfd8-47f7-44d9-9ec1-7a7a81537f8b.PDF?n=%E6%B1%87%E5%B7%9D%E6%8A%80%E6%9C%AF%EF%BC%9A2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf#page=15",
+        "evidence": "汇川技术提供新能源汽车电驱产品、工业机器人及机器视觉控制器。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company {uid:\"300124\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300124\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300124\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300124\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1
+  },
+  {
+    "kind": "基础",
+    "q": "汇川技术在哪个上市板块",
+    "expect": "创业板",
+    "passed": true,
+    "seconds": 0.2,
+    "answer": "汇川技术（300124）位于广东·深圳市，所属行业为制造业，于2010-09-28在深交所创业板上市。已核验的概念有新能源汽车、机器人、机器视觉。",
+    "codes": [
+      "300124"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 1605 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "汇川技术（300124）位于广东·深圳市，所属行业为制造业，于2010-09-28在深交所创业板上市。"
+      },
+      {
+        "title": "汇川技术2025年年度报告 · 第 15 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-28/e297dfd8-47f7-44d9-9ec1-7a7a81537f8b.PDF?n=%E6%B1%87%E5%B7%9D%E6%8A%80%E6%9C%AF%EF%BC%9A2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf#page=15",
+        "evidence": "汇川技术提供新能源汽车电驱产品、工业机器人及机器视觉控制器。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company {uid:\"300124\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300124\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300124\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300124\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1
+  },
+  {
+    "kind": "基础",
+    "q": "亿纬锂能位于哪个城市",
+    "expect": "惠州市",
+    "passed": true,
+    "seconds": 0.15,
+    "answer": "亿纬锂能（300014）位于广东·惠州市，所属行业为制造业，于2009-10-30在深交所创业板上市。已核验的概念有动力电池。",
+    "codes": [
+      "300014"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 1508 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "亿纬锂能（300014）位于广东·惠州市，所属行业为制造业，于2009-10-30在深交所创业板上市。"
+      },
+      {
+        "title": "亿纬锂能2025年年度报告 · 第 20 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-28/5c838bd3-422f-423d-a98c-d47ba58a06bf.PDF?n=%E4%BA%BF%E7%BA%AC%E9%94%82%E8%83%BD%EF%BC%9A2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf#page=20",
+        "evidence": "亿纬锂能在分产品收入中列出动力电池。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company {uid:\"300014\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300014\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300014\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300014\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1
+  },
+  {
+    "kind": "基础",
+    "q": "亿纬锂能在哪个上市板块",
+    "expect": "创业板",
+    "passed": true,
+    "seconds": 0.15,
+    "answer": "亿纬锂能（300014）位于广东·惠州市，所属行业为制造业，于2009-10-30在深交所创业板上市。已核验的概念有动力电池。",
+    "codes": [
+      "300014"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 1508 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "亿纬锂能（300014）位于广东·惠州市，所属行业为制造业，于2009-10-30在深交所创业板上市。"
+      },
+      {
+        "title": "亿纬锂能2025年年度报告 · 第 20 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-28/5c838bd3-422f-423d-a98c-d47ba58a06bf.PDF?n=%E4%BA%BF%E7%BA%AC%E9%94%82%E8%83%BD%EF%BC%9A2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf#page=20",
+        "evidence": "亿纬锂能在分产品收入中列出动力电池。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company {uid:\"300014\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300014\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300014\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300014\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1
+  },
+  {
+    "kind": "概念",
+    "q": "哪些公司涉及储能",
+    "expect": "7 家",
+    "passed": true,
+    "seconds": 1.59,
+    "answer": "匹配 7 家公司，包括国轩高科、比亚迪、英维克、欣旺达、阳光电源、先导智能、宁德时代。概念条件为储能。",
+    "codes": [
+      "002074",
+      "002594",
+      "002837",
+      "300207",
+      "300274",
+      "300450",
+      "300750"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 604 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "国轩高科（002074）位于安徽·合肥市，所属行业为制造业，于2006-10-18在深交所主板上市。"
+      },
+      {
+        "title": "国轩高科2025年年度报告 · 第 10 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-29/24ee6bf9-6daa-4f4f-ae46-12dfbe099287.pdf#page=10",
+        "evidence": "国轩高科开展动力电池系统、储能电池系统的研发、生产和销售。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1091 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "比亚迪（002594）位于广东·深圳市，所属行业为制造业，于2011-06-30在深交所主板上市。"
+      },
+      {
+        "title": "比亚迪2025年年度报告 · 第 26 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-28/f5cdbdbf-b138-4e83-8c6d-5a7eecb9e670.PDF#page=26",
+        "evidence": "比亚迪发布电动客车平台，披露沙特电网侧储能项目已开始交付。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1304 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "英维克（002837）位于广东·深圳市，所属行业为制造业，于2016-12-29在深交所主板上市。"
+      },
+      {
+        "title": "英维克2025年年度报告摘要 · 第 1 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-21/0f8fcf0d-8bb2-4417-a154-8fc52972e1a9.PDF#page=1",
+        "evidence": "英维克面向数据中心、储能系统、工业自动化与充电桩提供散热和温控方案。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1684 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "欣旺达（300207）位于广东·深圳市，所属行业为制造业，于2011-04-21在深交所创业板上市。"
+      },
+      {
+        "title": "欣旺达2025年年度报告摘要 · 第 2 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-24/689201e6-9be3-46f8-8fff-d69064e3292c.PDF#page=2",
+        "evidence": "欣旺达展示聚合物固态电芯、航空动力电池、工商业储能柜等产品。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1747 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "阳光电源（300274）位于安徽·合肥市，所属行业为制造业，于2011-11-02在深交所创业板上市。"
+      },
+      {
+        "title": "阳光电源2025年年度报告 · 第 12 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-01/81f0821a-02a0-447f-ac41-73f0805ba1b1.PDF#page=12",
+        "evidence": "阳光电源经营光伏逆变器、储能系统、风电变流产品、新能源汽车电控和充电设备。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1905 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "先导智能（300450）位于江苏·无锡市，所属行业为制造业，于2015-05-18在深交所创业板上市。"
+      },
+      {
+        "title": "先导智能2025年年度报告 · 第 10 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-31/755ba159-8524-4374-912b-1f00b6e3d794.PDF?n=%E5%85%88%E5%AF%BC%E6%99%BA%E8%83%BD%EF%BC%9A2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.PDF#page=10",
+        "evidence": "先导智能提供动力电池和储能电池的生产检测装备及整线智能制造方案。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 2192 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "宁德时代（300750）位于福建·宁德市，所属行业为制造业，于2018-06-11在深交所创业板上市。"
+      },
+      {
+        "title": "宁德时代2025年年度报告 · 第 22 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-10/f019f96b-b960-410b-b88f-08838a36d81b.PDF#page=22",
+        "evidence": "宁德时代披露储能电池销售和储能系统交付，并建设巧克力换电站。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company)-[:INVOLVES]->(t:Theme {uid:\"储能\"}) RETURN c.uid AS code",
+      "MATCH (c:Company {uid:\"002074\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002074\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002074\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002074\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"002594\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002594\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002594\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002594\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"002837\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002837\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002837\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002837\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300207\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300207\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300207\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300207\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300274\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300274\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300274\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300274\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300450\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300450\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300450\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300450\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300750\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300750\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300750\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300750\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 7
+  },
+  {
+    "kind": "概念",
+    "q": "哪些公司涉及换电",
+    "expect": "2 家",
+    "passed": true,
+    "seconds": 0.39,
+    "answer": "匹配 2 家公司，包括长安汽车、宁德时代。概念条件为换电。",
+    "codes": [
+      "000625",
+      "300750"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 176 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "长安汽车（000625）位于重庆·重庆市，所属行业为制造业，于1997-06-10在深交所主板上市。"
+      },
+      {
+        "title": "长安汽车2025年年度报告摘要 · 第 2 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-11/f1c1a8b7-8a93-425e-ab35-9d7e1f449533.PDF#page=2",
+        "evidence": "长安汽车发展智能网联新能源汽车，并布局智能驾驶和换电服务。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 2192 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "宁德时代（300750）位于福建·宁德市，所属行业为制造业，于2018-06-11在深交所创业板上市。"
+      },
+      {
+        "title": "宁德时代2025年年度报告 · 第 22 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-10/f019f96b-b960-410b-b88f-08838a36d81b.PDF#page=22",
+        "evidence": "宁德时代披露储能电池销售和储能系统交付，并建设巧克力换电站。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company)-[:INVOLVES]->(t:Theme {uid:\"换电\"}) RETURN c.uid AS code",
+      "MATCH (c:Company {uid:\"000625\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"000625\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"000625\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"000625\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300750\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300750\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300750\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300750\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 2
+  },
+  {
+    "kind": "概念",
+    "q": "哪些公司涉及机器人",
+    "expect": "5 家",
+    "passed": true,
+    "seconds": 0.97,
+    "answer": "匹配 5 家公司，包括美的集团、三花智控、大华股份、海康威视、汇川技术。概念条件为机器人。",
+    "codes": [
+      "000333",
+      "002050",
+      "002236",
+      "002415",
+      "300124"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 63 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "美的集团（000333）位于广东·佛山市，所属行业为制造业，于2013-09-18在深交所主板上市。"
+      },
+      {
+        "title": "美的集团2025年年度报告摘要 · 第 2 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-31/e0e9a792-05da-42dd-bbb9-04768cabf358.PDF#page=2",
+        "evidence": "美的集团披露机器人与自动化业务。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 582 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "三花智控（002050）位于浙江·绍兴市，所属行业为制造业，于2005-06-07在深交所主板上市。"
+      },
+      {
+        "title": "三花智控2025年年度报告 · 第 10 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-24/80d26a66-2c66-4eaa-bca0-f8a1a8f261a0.PDF#page=10",
+        "evidence": "三花智控开发热管理系统，并向仿生机器人执行器业务拓展。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 758 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "大华股份（002236）位于浙江·杭州市，所属行业为制造业，于2008-05-20在深交所主板上市。"
+      },
+      {
+        "title": "大华股份2025年年度报告摘要 · 第 50 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-18/78edc392-b220-41ba-ba94-0b0ad19beb7b.PDF#page=50",
+        "evidence": "大华股份披露华睿科技的工业视觉设备和物流搬运机器人，服务智能工厂。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 927 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "海康威视（002415）位于浙江·杭州市，所属行业为制造业，于2010-05-28在深交所主板上市。"
+      },
+      {
+        "title": "海康威视2025年年度报告 · 第 53 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-18/982c4407-83a0-4334-b5c2-b079590ff1ad.PDF#page=53",
+        "evidence": "海康威视在创新业务中披露海康机器人以人工智能等技术开发机器视觉和移动机器人产品。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1605 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "汇川技术（300124）位于广东·深圳市，所属行业为制造业，于2010-09-28在深交所创业板上市。"
+      },
+      {
+        "title": "汇川技术2025年年度报告 · 第 15 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-28/e297dfd8-47f7-44d9-9ec1-7a7a81537f8b.PDF?n=%E6%B1%87%E5%B7%9D%E6%8A%80%E6%9C%AF%EF%BC%9A2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf#page=15",
+        "evidence": "汇川技术提供新能源汽车电驱产品、工业机器人及机器视觉控制器。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company)-[:INVOLVES]->(t:Theme {uid:\"机器人\"}) RETURN c.uid AS code",
+      "MATCH (c:Company {uid:\"000333\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"000333\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"000333\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"000333\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"002050\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002050\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002050\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002050\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"002236\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002236\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002236\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002236\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"002415\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002415\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002415\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002415\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300124\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300124\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300124\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300124\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 5
+  },
+  {
+    "kind": "概念",
+    "q": "哪些公司涉及机器视觉",
+    "expect": "3 家",
+    "passed": true,
+    "seconds": 0.82,
+    "answer": "匹配 3 家公司，包括大华股份、海康威视、汇川技术。概念条件为机器视觉。",
+    "codes": [
+      "002236",
+      "002415",
+      "300124"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 758 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "大华股份（002236）位于浙江·杭州市，所属行业为制造业，于2008-05-20在深交所主板上市。"
+      },
+      {
+        "title": "大华股份2025年年度报告摘要 · 第 50 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-18/78edc392-b220-41ba-ba94-0b0ad19beb7b.PDF#page=50",
+        "evidence": "大华股份披露华睿科技的工业视觉设备和物流搬运机器人，服务智能工厂。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 927 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "海康威视（002415）位于浙江·杭州市，所属行业为制造业，于2010-05-28在深交所主板上市。"
+      },
+      {
+        "title": "海康威视2025年年度报告 · 第 53 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-18/982c4407-83a0-4334-b5c2-b079590ff1ad.PDF#page=53",
+        "evidence": "海康威视在创新业务中披露海康机器人以人工智能等技术开发机器视觉和移动机器人产品。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1605 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "汇川技术（300124）位于广东·深圳市，所属行业为制造业，于2010-09-28在深交所创业板上市。"
+      },
+      {
+        "title": "汇川技术2025年年度报告 · 第 15 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-28/e297dfd8-47f7-44d9-9ec1-7a7a81537f8b.PDF?n=%E6%B1%87%E5%B7%9D%E6%8A%80%E6%9C%AF%EF%BC%9A2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf#page=15",
+        "evidence": "汇川技术提供新能源汽车电驱产品、工业机器人及机器视觉控制器。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company)-[:INVOLVES]->(t:Theme {uid:\"机器视觉\"}) RETURN c.uid AS code",
+      "MATCH (c:Company {uid:\"002236\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002236\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002236\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002236\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"002415\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002415\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002415\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002415\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300124\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300124\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300124\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300124\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 3
+  },
+  {
+    "kind": "概念",
+    "q": "哪些公司涉及数据中心",
+    "expect": "2 家",
+    "passed": true,
+    "seconds": 0.4,
+    "answer": "匹配 2 家公司，包括英维克、中际旭创。概念条件为数据中心。",
+    "codes": [
+      "002837",
+      "300308"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 1304 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "英维克（002837）位于广东·深圳市，所属行业为制造业，于2016-12-29在深交所主板上市。"
+      },
+      {
+        "title": "英维克2025年年度报告摘要 · 第 1 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-21/0f8fcf0d-8bb2-4417-a154-8fc52972e1a9.PDF#page=1",
+        "evidence": "英维克面向数据中心、储能系统、工业自动化与充电桩提供散热和温控方案。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1778 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "中际旭创（300308）位于山东·烟台市，所属行业为制造业，于2012-04-10在深交所创业板上市。"
+      },
+      {
+        "title": "中际旭创2025年年度报告摘要 · 第 3 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-31/0705fce8-6b15-46e2-b0b1-85fcca93b698.PDF?n=%E4%B8%AD%E9%99%85%E6%97%AD%E5%88%9B%EF%BC%9A2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%E6%91%98%E8%A6%81.PDF#page=3",
+        "evidence": "中际旭创向云数据中心提供多种速率的高速光模块。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company)-[:INVOLVES]->(t:Theme {uid:\"数据中心\"}) RETURN c.uid AS code",
+      "MATCH (c:Company {uid:\"002837\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002837\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002837\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002837\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300308\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300308\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300308\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300308\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 2
+  },
+  {
+    "kind": "概念",
+    "q": "哪些公司涉及人工智能",
+    "expect": "2 家",
+    "passed": true,
+    "seconds": 0.58,
+    "answer": "匹配 2 家公司，包括科大讯飞、海康威视。概念条件为人工智能。",
+    "codes": [
+      "002230",
+      "002415"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 753 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "科大讯飞（002230）位于安徽·合肥市，所属行业为信息技术，于2008-05-12在深交所主板上市。"
+      },
+      {
+        "title": "科大讯飞2025年年度报告 · 第 18 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-29/6982b351-77aa-4dc6-93df-4f4d3fe4e9bd.PDF#page=18",
+        "evidence": "科大讯飞以星火大模型向金融、汽车等企业提供人工智能应用方案。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 927 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "海康威视（002415）位于浙江·杭州市，所属行业为制造业，于2010-05-28在深交所主板上市。"
+      },
+      {
+        "title": "海康威视2025年年度报告 · 第 53 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-18/982c4407-83a0-4334-b5c2-b079590ff1ad.PDF#page=53",
+        "evidence": "海康威视在创新业务中披露海康机器人以人工智能等技术开发机器视觉和移动机器人产品。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company)-[:INVOLVES]->(t:Theme {uid:\"人工智能\"}) RETURN c.uid AS code",
+      "MATCH (c:Company {uid:\"002230\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002230\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002230\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002230\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"002415\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002415\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002415\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002415\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 2
+  },
+  {
+    "kind": "概念",
+    "q": "哪些公司涉及新能源汽车",
+    "expect": "4 家",
+    "passed": true,
+    "seconds": 0.96,
+    "answer": "匹配 4 家公司，包括长安汽车、比亚迪、汇川技术、阳光电源。概念条件为新能源汽车。",
+    "codes": [
+      "000625",
+      "002594",
+      "300124",
+      "300274"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 176 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "长安汽车（000625）位于重庆·重庆市，所属行业为制造业，于1997-06-10在深交所主板上市。"
+      },
+      {
+        "title": "长安汽车2025年年度报告摘要 · 第 2 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-11/f1c1a8b7-8a93-425e-ab35-9d7e1f449533.PDF#page=2",
+        "evidence": "长安汽车发展智能网联新能源汽车，并布局智能驾驶和换电服务。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1091 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "比亚迪（002594）位于广东·深圳市，所属行业为制造业，于2011-06-30在深交所主板上市。"
+      },
+      {
+        "title": "比亚迪2025年年度报告 · 第 26 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-28/f5cdbdbf-b138-4e83-8c6d-5a7eecb9e670.PDF#page=26",
+        "evidence": "比亚迪发布电动客车平台，披露沙特电网侧储能项目已开始交付。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1605 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "汇川技术（300124）位于广东·深圳市，所属行业为制造业，于2010-09-28在深交所创业板上市。"
+      },
+      {
+        "title": "汇川技术2025年年度报告 · 第 15 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-28/e297dfd8-47f7-44d9-9ec1-7a7a81537f8b.PDF?n=%E6%B1%87%E5%B7%9D%E6%8A%80%E6%9C%AF%EF%BC%9A2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf#page=15",
+        "evidence": "汇川技术提供新能源汽车电驱产品、工业机器人及机器视觉控制器。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1747 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "阳光电源（300274）位于安徽·合肥市，所属行业为制造业，于2011-11-02在深交所创业板上市。"
+      },
+      {
+        "title": "阳光电源2025年年度报告 · 第 12 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-01/81f0821a-02a0-447f-ac41-73f0805ba1b1.PDF#page=12",
+        "evidence": "阳光电源经营光伏逆变器、储能系统、风电变流产品、新能源汽车电控和充电设备。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company)-[:INVOLVES]->(t:Theme {uid:\"新能源汽车\"}) RETURN c.uid AS code",
+      "MATCH (c:Company {uid:\"000625\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"000625\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"000625\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"000625\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"002594\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002594\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002594\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002594\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300124\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300124\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300124\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300124\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300274\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300274\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300274\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300274\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 4
+  },
+  {
+    "kind": "概念",
+    "q": "哪些公司涉及动力电池",
+    "expect": "4 家",
+    "passed": true,
+    "seconds": 1.03,
+    "answer": "匹配 4 家公司，包括国轩高科、亿纬锂能、欣旺达、先导智能。概念条件为动力电池。",
+    "codes": [
+      "002074",
+      "300014",
+      "300207",
+      "300450"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 604 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "国轩高科（002074）位于安徽·合肥市，所属行业为制造业，于2006-10-18在深交所主板上市。"
+      },
+      {
+        "title": "国轩高科2025年年度报告 · 第 10 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-29/24ee6bf9-6daa-4f4f-ae46-12dfbe099287.pdf#page=10",
+        "evidence": "国轩高科开展动力电池系统、储能电池系统的研发、生产和销售。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1508 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "亿纬锂能（300014）位于广东·惠州市，所属行业为制造业，于2009-10-30在深交所创业板上市。"
+      },
+      {
+        "title": "亿纬锂能2025年年度报告 · 第 20 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-28/5c838bd3-422f-423d-a98c-d47ba58a06bf.PDF?n=%E4%BA%BF%E7%BA%AC%E9%94%82%E8%83%BD%EF%BC%9A2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf#page=20",
+        "evidence": "亿纬锂能在分产品收入中列出动力电池。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1684 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "欣旺达（300207）位于广东·深圳市，所属行业为制造业，于2011-04-21在深交所创业板上市。"
+      },
+      {
+        "title": "欣旺达2025年年度报告摘要 · 第 2 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-24/689201e6-9be3-46f8-8fff-d69064e3292c.PDF#page=2",
+        "evidence": "欣旺达展示聚合物固态电芯、航空动力电池、工商业储能柜等产品。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1905 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "先导智能（300450）位于江苏·无锡市，所属行业为制造业，于2015-05-18在深交所创业板上市。"
+      },
+      {
+        "title": "先导智能2025年年度报告 · 第 10 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-31/755ba159-8524-4374-912b-1f00b6e3d794.PDF?n=%E5%85%88%E5%AF%BC%E6%99%BA%E8%83%BD%EF%BC%9A2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.PDF#page=10",
+        "evidence": "先导智能提供动力电池和储能电池的生产检测装备及整线智能制造方案。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company)-[:INVOLVES]->(t:Theme {uid:\"动力电池\"}) RETURN c.uid AS code",
+      "MATCH (c:Company {uid:\"002074\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002074\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002074\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002074\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300014\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300014\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300014\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300014\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300207\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300207\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300207\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300207\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300450\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300450\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300450\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300450\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 4
+  },
+  {
+    "kind": "概念",
+    "q": "哪些公司涉及光伏",
+    "expect": "阳光电源",
+    "passed": true,
+    "seconds": 0.31,
+    "answer": "匹配 1 家公司，包括阳光电源。概念条件为光伏。",
+    "codes": [
+      "300274"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 1747 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "阳光电源（300274）位于安徽·合肥市，所属行业为制造业，于2011-11-02在深交所创业板上市。"
+      },
+      {
+        "title": "阳光电源2025年年度报告 · 第 12 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-01/81f0821a-02a0-447f-ac41-73f0805ba1b1.PDF#page=12",
+        "evidence": "阳光电源经营光伏逆变器、储能系统、风电变流产品、新能源汽车电控和充电设备。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company)-[:INVOLVES]->(t:Theme {uid:\"光伏\"}) RETURN c.uid AS code",
+      "MATCH (c:Company {uid:\"300274\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300274\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300274\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300274\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1
+  },
+  {
+    "kind": "概念",
+    "q": "哪些公司涉及热管理",
+    "expect": "2 家",
+    "passed": true,
+    "seconds": 0.82,
+    "answer": "匹配 2 家公司，包括三花智控、英维克。概念条件为热管理。",
+    "codes": [
+      "002050",
+      "002837"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 582 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "三花智控（002050）位于浙江·绍兴市，所属行业为制造业，于2005-06-07在深交所主板上市。"
+      },
+      {
+        "title": "三花智控2025年年度报告 · 第 10 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-24/80d26a66-2c66-4eaa-bca0-f8a1a8f261a0.PDF#page=10",
+        "evidence": "三花智控开发热管理系统，并向仿生机器人执行器业务拓展。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1304 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "英维克（002837）位于广东·深圳市，所属行业为制造业，于2016-12-29在深交所主板上市。"
+      },
+      {
+        "title": "英维克2025年年度报告摘要 · 第 1 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-21/0f8fcf0d-8bb2-4417-a154-8fc52972e1a9.PDF#page=1",
+        "evidence": "英维克面向数据中心、储能系统、工业自动化与充电桩提供散热和温控方案。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company)-[:INVOLVES]->(t:Theme {uid:\"热管理\"}) RETURN c.uid AS code",
+      "MATCH (c:Company {uid:\"002050\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002050\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002050\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002050\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"002837\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002837\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002837\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002837\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 2
+  },
+  {
+    "kind": "多跳",
+    "q": "比亚迪和宁德时代的共同概念",
+    "expect": "储能",
+    "passed": true,
+    "seconds": 0.64,
+    "answer": "比亚迪、宁德时代的共同概念是储能。",
+    "codes": [
+      "002594",
+      "300750"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 1091 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "比亚迪（002594）位于广东·深圳市，所属行业为制造业，于2011-06-30在深交所主板上市。"
+      },
+      {
+        "title": "比亚迪2025年年度报告 · 第 26 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-28/f5cdbdbf-b138-4e83-8c6d-5a7eecb9e670.PDF#page=26",
+        "evidence": "比亚迪发布电动客车平台，披露沙特电网侧储能项目已开始交付。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 2192 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "宁德时代（300750）位于福建·宁德市，所属行业为制造业，于2018-06-11在深交所创业板上市。"
+      },
+      {
+        "title": "宁德时代2025年年度报告 · 第 22 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-10/f019f96b-b960-410b-b88f-08838a36d81b.PDF#page=22",
+        "evidence": "宁德时代披露储能电池销售和储能系统交付，并建设巧克力换电站。"
+      }
+    ],
+    "cypher": [
+      "MATCH (a:Company {uid:\"002594\"})-[:INVOLVES]->(t:Theme)<-[:INVOLVES]-(b:Company {uid:\"300750\"}) RETURN t.name AS name",
+      "MATCH (c:Company {uid:\"002594\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002594\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002594\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002594\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300750\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300750\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300750\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300750\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 2
+  },
+  {
+    "kind": "多跳",
+    "q": "比亚迪和宁德时代的最短路径",
+    "expect": "→",
+    "passed": true,
+    "seconds": 0.51,
+    "answer": "最短主题路径为 比亚迪 → 储能 → 宁德时代。",
+    "codes": [
+      "002594",
+      "300750"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 1091 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "比亚迪（002594）位于广东·深圳市，所属行业为制造业，于2011-06-30在深交所主板上市。"
+      },
+      {
+        "title": "比亚迪2025年年度报告 · 第 26 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-28/f5cdbdbf-b138-4e83-8c6d-5a7eecb9e670.PDF#page=26",
+        "evidence": "比亚迪发布电动客车平台，披露沙特电网侧储能项目已开始交付。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 2192 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "宁德时代（300750）位于福建·宁德市，所属行业为制造业，于2018-06-11在深交所创业板上市。"
+      },
+      {
+        "title": "宁德时代2025年年度报告 · 第 22 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-10/f019f96b-b960-410b-b88f-08838a36d81b.PDF#page=22",
+        "evidence": "宁德时代披露储能电池销售和储能系统交付，并建设巧克力换电站。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company)-[:INVOLVES]->(t:Theme) RETURN c.uid AS code,t.name AS theme",
+      "MATCH (c:Company {uid:\"002594\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002594\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002594\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002594\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300750\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300750\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300750\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300750\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 2
+  },
+  {
+    "kind": "多跳",
+    "q": "阳光电源和长安汽车的共同概念",
+    "expect": "新能源汽车",
+    "passed": true,
+    "seconds": 0.49,
+    "answer": "阳光电源、长安汽车的共同概念是新能源汽车。",
+    "codes": [
+      "300274",
+      "000625"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 1747 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "阳光电源（300274）位于安徽·合肥市，所属行业为制造业，于2011-11-02在深交所创业板上市。"
+      },
+      {
+        "title": "阳光电源2025年年度报告 · 第 12 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-01/81f0821a-02a0-447f-ac41-73f0805ba1b1.PDF#page=12",
+        "evidence": "阳光电源经营光伏逆变器、储能系统、风电变流产品、新能源汽车电控和充电设备。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 176 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "长安汽车（000625）位于重庆·重庆市，所属行业为制造业，于1997-06-10在深交所主板上市。"
+      },
+      {
+        "title": "长安汽车2025年年度报告摘要 · 第 2 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-11/f1c1a8b7-8a93-425e-ab35-9d7e1f449533.PDF#page=2",
+        "evidence": "长安汽车发展智能网联新能源汽车，并布局智能驾驶和换电服务。"
+      }
+    ],
+    "cypher": [
+      "MATCH (a:Company {uid:\"300274\"})-[:INVOLVES]->(t:Theme)<-[:INVOLVES]-(b:Company {uid:\"000625\"}) RETURN t.name AS name",
+      "MATCH (c:Company {uid:\"300274\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300274\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300274\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300274\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"000625\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"000625\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"000625\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"000625\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 2
+  },
+  {
+    "kind": "多跳",
+    "q": "阳光电源和长安汽车的最短路径",
+    "expect": "→",
+    "passed": true,
+    "seconds": 0.48,
+    "answer": "最短主题路径为 阳光电源 → 新能源汽车 → 长安汽车。",
+    "codes": [
+      "300274",
+      "000625"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 1747 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "阳光电源（300274）位于安徽·合肥市，所属行业为制造业，于2011-11-02在深交所创业板上市。"
+      },
+      {
+        "title": "阳光电源2025年年度报告 · 第 12 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-01/81f0821a-02a0-447f-ac41-73f0805ba1b1.PDF#page=12",
+        "evidence": "阳光电源经营光伏逆变器、储能系统、风电变流产品、新能源汽车电控和充电设备。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 176 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "长安汽车（000625）位于重庆·重庆市，所属行业为制造业，于1997-06-10在深交所主板上市。"
+      },
+      {
+        "title": "长安汽车2025年年度报告摘要 · 第 2 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-11/f1c1a8b7-8a93-425e-ab35-9d7e1f449533.PDF#page=2",
+        "evidence": "长安汽车发展智能网联新能源汽车，并布局智能驾驶和换电服务。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company)-[:INVOLVES]->(t:Theme) RETURN c.uid AS code,t.name AS theme",
+      "MATCH (c:Company {uid:\"300274\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300274\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300274\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300274\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"000625\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"000625\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"000625\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"000625\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 2
+  },
+  {
+    "kind": "多跳",
+    "q": "科大讯飞和海康威视的共同概念",
+    "expect": "人工智能",
+    "passed": true,
+    "seconds": 0.62,
+    "answer": "科大讯飞、海康威视的共同概念是人工智能。",
+    "codes": [
+      "002230",
+      "002415"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 753 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "科大讯飞（002230）位于安徽·合肥市，所属行业为信息技术，于2008-05-12在深交所主板上市。"
+      },
+      {
+        "title": "科大讯飞2025年年度报告 · 第 18 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-29/6982b351-77aa-4dc6-93df-4f4d3fe4e9bd.PDF#page=18",
+        "evidence": "科大讯飞以星火大模型向金融、汽车等企业提供人工智能应用方案。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 927 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "海康威视（002415）位于浙江·杭州市，所属行业为制造业，于2010-05-28在深交所主板上市。"
+      },
+      {
+        "title": "海康威视2025年年度报告 · 第 53 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-18/982c4407-83a0-4334-b5c2-b079590ff1ad.PDF#page=53",
+        "evidence": "海康威视在创新业务中披露海康机器人以人工智能等技术开发机器视觉和移动机器人产品。"
+      }
+    ],
+    "cypher": [
+      "MATCH (a:Company {uid:\"002230\"})-[:INVOLVES]->(t:Theme)<-[:INVOLVES]-(b:Company {uid:\"002415\"}) RETURN t.name AS name",
+      "MATCH (c:Company {uid:\"002230\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002230\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002230\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002230\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"002415\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002415\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002415\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002415\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 2
+  },
+  {
+    "kind": "多跳",
+    "q": "科大讯飞和海康威视的最短路径",
+    "expect": "→",
+    "passed": true,
+    "seconds": 0.5,
+    "answer": "最短主题路径为 科大讯飞 → 人工智能 → 海康威视。",
+    "codes": [
+      "002230",
+      "002415"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 753 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "科大讯飞（002230）位于安徽·合肥市，所属行业为信息技术，于2008-05-12在深交所主板上市。"
+      },
+      {
+        "title": "科大讯飞2025年年度报告 · 第 18 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-29/6982b351-77aa-4dc6-93df-4f4d3fe4e9bd.PDF#page=18",
+        "evidence": "科大讯飞以星火大模型向金融、汽车等企业提供人工智能应用方案。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 927 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "海康威视（002415）位于浙江·杭州市，所属行业为制造业，于2010-05-28在深交所主板上市。"
+      },
+      {
+        "title": "海康威视2025年年度报告 · 第 53 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-18/982c4407-83a0-4334-b5c2-b079590ff1ad.PDF#page=53",
+        "evidence": "海康威视在创新业务中披露海康机器人以人工智能等技术开发机器视觉和移动机器人产品。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company)-[:INVOLVES]->(t:Theme) RETURN c.uid AS code,t.name AS theme",
+      "MATCH (c:Company {uid:\"002230\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002230\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002230\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002230\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"002415\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002415\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002415\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002415\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 2
+  },
+  {
+    "kind": "多跳",
+    "q": "美的集团和三花智控的共同概念",
+    "expect": "机器人",
+    "passed": true,
+    "seconds": 0.61,
+    "answer": "美的集团、三花智控的共同概念是机器人。",
+    "codes": [
+      "000333",
+      "002050"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 63 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "美的集团（000333）位于广东·佛山市，所属行业为制造业，于2013-09-18在深交所主板上市。"
+      },
+      {
+        "title": "美的集团2025年年度报告摘要 · 第 2 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-31/e0e9a792-05da-42dd-bbb9-04768cabf358.PDF#page=2",
+        "evidence": "美的集团披露机器人与自动化业务。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 582 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "三花智控（002050）位于浙江·绍兴市，所属行业为制造业，于2005-06-07在深交所主板上市。"
+      },
+      {
+        "title": "三花智控2025年年度报告 · 第 10 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-24/80d26a66-2c66-4eaa-bca0-f8a1a8f261a0.PDF#page=10",
+        "evidence": "三花智控开发热管理系统，并向仿生机器人执行器业务拓展。"
+      }
+    ],
+    "cypher": [
+      "MATCH (a:Company {uid:\"000333\"})-[:INVOLVES]->(t:Theme)<-[:INVOLVES]-(b:Company {uid:\"002050\"}) RETURN t.name AS name",
+      "MATCH (c:Company {uid:\"000333\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"000333\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"000333\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"000333\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"002050\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002050\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002050\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002050\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 2
+  },
+  {
+    "kind": "多跳",
+    "q": "美的集团和三花智控的最短路径",
+    "expect": "→",
+    "passed": true,
+    "seconds": 0.71,
+    "answer": "最短主题路径为 美的集团 → 机器人 → 三花智控。",
+    "codes": [
+      "000333",
+      "002050"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 63 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "美的集团（000333）位于广东·佛山市，所属行业为制造业，于2013-09-18在深交所主板上市。"
+      },
+      {
+        "title": "美的集团2025年年度报告摘要 · 第 2 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-31/e0e9a792-05da-42dd-bbb9-04768cabf358.PDF#page=2",
+        "evidence": "美的集团披露机器人与自动化业务。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 582 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "三花智控（002050）位于浙江·绍兴市，所属行业为制造业，于2005-06-07在深交所主板上市。"
+      },
+      {
+        "title": "三花智控2025年年度报告 · 第 10 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-24/80d26a66-2c66-4eaa-bca0-f8a1a8f261a0.PDF#page=10",
+        "evidence": "三花智控开发热管理系统，并向仿生机器人执行器业务拓展。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company)-[:INVOLVES]->(t:Theme) RETURN c.uid AS code,t.name AS theme",
+      "MATCH (c:Company {uid:\"000333\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"000333\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"000333\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"000333\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"002050\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002050\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002050\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002050\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 2
+  },
+  {
+    "kind": "多跳",
+    "q": "大华股份和汇川技术的共同概念",
+    "expect": "机器视觉",
+    "passed": true,
+    "seconds": 0.56,
+    "answer": "大华股份、汇川技术的共同概念是机器人、机器视觉。",
+    "codes": [
+      "002236",
+      "300124"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 758 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "大华股份（002236）位于浙江·杭州市，所属行业为制造业，于2008-05-20在深交所主板上市。"
+      },
+      {
+        "title": "大华股份2025年年度报告摘要 · 第 50 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-18/78edc392-b220-41ba-ba94-0b0ad19beb7b.PDF#page=50",
+        "evidence": "大华股份披露华睿科技的工业视觉设备和物流搬运机器人，服务智能工厂。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1605 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "汇川技术（300124）位于广东·深圳市，所属行业为制造业，于2010-09-28在深交所创业板上市。"
+      },
+      {
+        "title": "汇川技术2025年年度报告 · 第 15 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-28/e297dfd8-47f7-44d9-9ec1-7a7a81537f8b.PDF?n=%E6%B1%87%E5%B7%9D%E6%8A%80%E6%9C%AF%EF%BC%9A2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf#page=15",
+        "evidence": "汇川技术提供新能源汽车电驱产品、工业机器人及机器视觉控制器。"
+      }
+    ],
+    "cypher": [
+      "MATCH (a:Company {uid:\"002236\"})-[:INVOLVES]->(t:Theme)<-[:INVOLVES]-(b:Company {uid:\"300124\"}) RETURN t.name AS name",
+      "MATCH (c:Company {uid:\"002236\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002236\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002236\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002236\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300124\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300124\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300124\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300124\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 2
+  },
+  {
+    "kind": "多跳",
+    "q": "大华股份和汇川技术的最短路径",
+    "expect": "→",
+    "passed": true,
+    "seconds": 0.89,
+    "answer": "最短主题路径为 大华股份 → 机器人 → 汇川技术。",
+    "codes": [
+      "002236",
+      "300124"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 758 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "大华股份（002236）位于浙江·杭州市，所属行业为制造业，于2008-05-20在深交所主板上市。"
+      },
+      {
+        "title": "大华股份2025年年度报告摘要 · 第 50 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-18/78edc392-b220-41ba-ba94-0b0ad19beb7b.PDF#page=50",
+        "evidence": "大华股份披露华睿科技的工业视觉设备和物流搬运机器人，服务智能工厂。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1605 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "汇川技术（300124）位于广东·深圳市，所属行业为制造业，于2010-09-28在深交所创业板上市。"
+      },
+      {
+        "title": "汇川技术2025年年度报告 · 第 15 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-28/e297dfd8-47f7-44d9-9ec1-7a7a81537f8b.PDF?n=%E6%B1%87%E5%B7%9D%E6%8A%80%E6%9C%AF%EF%BC%9A2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf#page=15",
+        "evidence": "汇川技术提供新能源汽车电驱产品、工业机器人及机器视觉控制器。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company)-[:INVOLVES]->(t:Theme) RETURN c.uid AS code,t.name AS theme",
+      "MATCH (c:Company {uid:\"002236\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002236\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002236\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002236\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300124\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300124\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300124\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300124\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 2
+  },
+  {
+    "kind": "追问",
+    "q": "其中哪些在安徽",
+    "expect": [
+      "002074",
+      "300274"
+    ],
+    "passed": true,
+    "seconds": 1.23,
+    "answer": "匹配 2 家公司，包括国轩高科、阳光电源。",
+    "codes": [
+      "002074",
+      "300274"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 604 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "国轩高科（002074）位于安徽·合肥市，所属行业为制造业，于2006-10-18在深交所主板上市。"
+      },
+      {
+        "title": "国轩高科2025年年度报告 · 第 10 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-29/24ee6bf9-6daa-4f4f-ae46-12dfbe099287.pdf#page=10",
+        "evidence": "国轩高科开展动力电池系统、储能电池系统的研发、生产和销售。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1747 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "阳光电源（300274）位于安徽·合肥市，所属行业为制造业，于2011-11-02在深交所创业板上市。"
+      },
+      {
+        "title": "阳光电源2025年年度报告 · 第 12 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-01/81f0821a-02a0-447f-ac41-73f0805ba1b1.PDF#page=12",
+        "evidence": "阳光电源经营光伏逆变器、储能系统、风电变流产品、新能源汽车电控和充电设备。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company)-[:LOCATED]->(:City)-[:IN_REGION]->(v:Region {name:\"安徽\"}) RETURN c.uid AS code",
+      "MATCH (c:Company {uid:\"002074\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002074\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002074\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002074\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300274\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300274\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300274\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300274\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 2
+  },
+  {
+    "kind": "追问",
+    "q": "其中哪些在福建",
+    "expect": [
+      "300750"
+    ],
+    "passed": true,
+    "seconds": 0.42,
+    "answer": "匹配 1 家公司，包括宁德时代。",
+    "codes": [
+      "300750"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 2192 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "宁德时代（300750）位于福建·宁德市，所属行业为制造业，于2018-06-11在深交所创业板上市。"
+      },
+      {
+        "title": "宁德时代2025年年度报告 · 第 22 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-10/f019f96b-b960-410b-b88f-08838a36d81b.PDF#page=22",
+        "evidence": "宁德时代披露储能电池销售和储能系统交付，并建设巧克力换电站。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company)-[:LOCATED]->(:City)-[:IN_REGION]->(v:Region {name:\"福建\"}) RETURN c.uid AS code",
+      "MATCH (c:Company {uid:\"300750\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300750\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300750\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300750\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1
+  },
+  {
+    "kind": "追问",
+    "q": "其中哪些在江苏",
+    "expect": [
+      "300450"
+    ],
+    "passed": true,
+    "seconds": 0.3,
+    "answer": "匹配 1 家公司，包括先导智能。",
+    "codes": [
+      "300450"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 1905 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "先导智能（300450）位于江苏·无锡市，所属行业为制造业，于2015-05-18在深交所创业板上市。"
+      },
+      {
+        "title": "先导智能2025年年度报告 · 第 10 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-31/755ba159-8524-4374-912b-1f00b6e3d794.PDF?n=%E5%85%88%E5%AF%BC%E6%99%BA%E8%83%BD%EF%BC%9A2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.PDF#page=10",
+        "evidence": "先导智能提供动力电池和储能电池的生产检测装备及整线智能制造方案。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company)-[:LOCATED]->(:City)-[:IN_REGION]->(v:Region {name:\"江苏\"}) RETURN c.uid AS code",
+      "MATCH (c:Company {uid:\"300450\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300450\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300450\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300450\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 1
+  },
+  {
+    "kind": "追问",
+    "q": "其中哪些在主板",
+    "expect": [
+      "002074",
+      "002594",
+      "002837"
+    ],
+    "passed": true,
+    "seconds": 1.06,
+    "answer": "匹配 3 家公司，包括国轩高科、比亚迪、英维克。",
+    "codes": [
+      "002074",
+      "002594",
+      "002837"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 604 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "国轩高科（002074）位于安徽·合肥市，所属行业为制造业，于2006-10-18在深交所主板上市。"
+      },
+      {
+        "title": "国轩高科2025年年度报告 · 第 10 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-29/24ee6bf9-6daa-4f4f-ae46-12dfbe099287.pdf#page=10",
+        "evidence": "国轩高科开展动力电池系统、储能电池系统的研发、生产和销售。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1091 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "比亚迪（002594）位于广东·深圳市，所属行业为制造业，于2011-06-30在深交所主板上市。"
+      },
+      {
+        "title": "比亚迪2025年年度报告 · 第 26 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-28/f5cdbdbf-b138-4e83-8c6d-5a7eecb9e670.PDF#page=26",
+        "evidence": "比亚迪发布电动客车平台，披露沙特电网侧储能项目已开始交付。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1304 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "英维克（002837）位于广东·深圳市，所属行业为制造业，于2016-12-29在深交所主板上市。"
+      },
+      {
+        "title": "英维克2025年年度报告摘要 · 第 1 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-21/0f8fcf0d-8bb2-4417-a154-8fc52972e1a9.PDF#page=1",
+        "evidence": "英维克面向数据中心、储能系统、工业自动化与充电桩提供散热和温控方案。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company)-[:ON_BOARD]->(v:Board {name:\"主板\"}) RETURN c.uid AS code",
+      "MATCH (c:Company {uid:\"002074\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002074\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002074\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002074\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"002594\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002594\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002594\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002594\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"002837\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"002837\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"002837\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"002837\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 3
+  },
+  {
+    "kind": "追问",
+    "q": "其中哪些在创业板",
+    "expect": [
+      "300207",
+      "300274",
+      "300450",
+      "300750"
+    ],
+    "passed": true,
+    "seconds": 2.22,
+    "answer": "匹配 4 家公司，包括欣旺达、阳光电源、先导智能、宁德时代。",
+    "codes": [
+      "300207",
+      "300274",
+      "300450",
+      "300750"
+    ],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 1684 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "欣旺达（300207）位于广东·深圳市，所属行业为制造业，于2011-04-21在深交所创业板上市。"
+      },
+      {
+        "title": "欣旺达2025年年度报告摘要 · 第 2 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-24/689201e6-9be3-46f8-8fff-d69064e3292c.PDF#page=2",
+        "evidence": "欣旺达展示聚合物固态电芯、航空动力电池、工商业储能柜等产品。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1747 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "阳光电源（300274）位于安徽·合肥市，所属行业为制造业，于2011-11-02在深交所创业板上市。"
+      },
+      {
+        "title": "阳光电源2025年年度报告 · 第 12 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-01/81f0821a-02a0-447f-ac41-73f0805ba1b1.PDF#page=12",
+        "evidence": "阳光电源经营光伏逆变器、储能系统、风电变流产品、新能源汽车电控和充电设备。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 1905 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "先导智能（300450）位于江苏·无锡市，所属行业为制造业，于2015-05-18在深交所创业板上市。"
+      },
+      {
+        "title": "先导智能2025年年度报告 · 第 10 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-31/755ba159-8524-4374-912b-1f00b6e3d794.PDF?n=%E5%85%88%E5%AF%BC%E6%99%BA%E8%83%BD%EF%BC%9A2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.PDF#page=10",
+        "evidence": "先导智能提供动力电池和储能电池的生产检测装备及整线智能制造方案。"
+      },
+      {
+        "title": "深交所 A 股列表 · 第 2192 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "宁德时代（300750）位于福建·宁德市，所属行业为制造业，于2018-06-11在深交所创业板上市。"
+      },
+      {
+        "title": "宁德时代2025年年度报告 · 第 22 页",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-10/f019f96b-b960-410b-b88f-08838a36d81b.PDF#page=22",
+        "evidence": "宁德时代披露储能电池销售和储能系统交付，并建设巧克力换电站。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company)-[:ON_BOARD]->(v:Board {name:\"创业板\"}) RETURN c.uid AS code",
+      "MATCH (c:Company {uid:\"300207\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300207\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300207\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300207\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300274\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300274\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300274\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300274\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300450\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300450\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300450\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300450\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme",
+      "MATCH (c:Company {uid:\"300750\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"300750\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"300750\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"300750\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "证据检索",
+    "reason": "",
+    "engine": "TuGraph",
+    "count": 4
+  },
+  {
+    "kind": "拒答",
+    "q": "比亚迪明天会涨吗",
+    "expect": "证据不足",
+    "passed": true,
+    "seconds": 0.0,
+    "answer": "当前证据不足。现有材料仅支持公司基本资料与 2025 年业务主题，无法证明交易、财务或预测类结论。",
+    "codes": [],
+    "refs": [],
+    "cypher": [],
+    "alerts": [],
+    "model": "拒答",
+    "reason": "现有材料仅支持公司基本资料与 2025 年业务主题，无法证明交易、财务或预测类结论。",
+    "engine": "TuGraph"
+  },
+  {
+    "kind": "拒答",
+    "q": "宁德时代净利润",
+    "expect": "证据不足",
+    "passed": true,
+    "seconds": 0.0,
+    "answer": "当前证据不足。现有材料仅支持公司基本资料与 2025 年业务主题，无法证明交易、财务或预测类结论。",
+    "codes": [],
+    "refs": [],
+    "cypher": [],
+    "alerts": [],
+    "model": "拒答",
+    "reason": "现有材料仅支持公司基本资料与 2025 年业务主题，无法证明交易、财务或预测类结论。",
+    "engine": "TuGraph"
+  },
+  {
+    "kind": "拒答",
+    "q": "600519属于哪个行业",
+    "expect": "证据不足",
+    "passed": true,
+    "seconds": 0.0,
+    "answer": "当前证据不足。代码不在深市清单。",
+    "codes": [],
+    "refs": [],
+    "cypher": [],
+    "alerts": [],
+    "model": "拒答",
+    "reason": "代码不在深市清单。",
+    "engine": "TuGraph"
+  },
+  {
+    "kind": "拒答",
+    "q": "平安银行有哪些概念",
+    "expect": "证据不足",
+    "passed": true,
+    "seconds": 0.6,
+    "answer": "当前证据不足。该公司的年报尚未纳入样本。",
+    "codes": [],
+    "refs": [
+      {
+        "title": "深交所 A 股列表 · 第 2 行",
+        "url": "https://www.szse.cn/market/product/stock/list/",
+        "evidence": "平安银行（000001）位于广东·深圳市，所属行业为金融业，于1991-04-03在深交所主板上市。"
+      }
+    ],
+    "cypher": [
+      "MATCH (c:Company {uid:\"000001\"})-[:IN_SECTOR]->(i:Industry) RETURN c.name AS company,i.name AS industry,c.listed AS listed,c.rowno AS rowno",
+      "MATCH (c:Company {uid:\"000001\"})-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN l.name AS city,p.name AS region",
+      "MATCH (c:Company {uid:\"000001\"})-[:ON_BOARD]->(b:Board) RETURN b.name AS board",
+      "MATCH (c:Company {uid:\"000001\"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN d.name AS title,d.url AS url,d.evidence AS evidence,t.name AS theme"
+    ],
+    "alerts": [],
+    "model": "拒答",
+    "reason": "该公司的年报尚未纳入样本。",
+    "engine": "TuGraph"
+  },
+  {
+    "kind": "拒答",
+    "q": "比亚迪给宁德时代供货吗",
+    "expect": "证据不足",
+    "passed": true,
+    "seconds": 0.0,
+    "answer": "当前证据不足。现有材料仅支持公司基本资料与 2025 年业务主题，无法证明交易、财务或预测类结论。",
+    "codes": [],
+    "refs": [],
+    "cypher": [],
+    "alerts": [],
+    "model": "拒答",
+    "reason": "现有材料仅支持公司基本资料与 2025 年业务主题，无法证明交易、财务或预测类结论。",
+    "engine": "TuGraph"
+  }
+]

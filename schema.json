@@ -1,0 +1,67 @@
+{
+  "vertices": {
+    "Company": [
+      "uid",
+      "name",
+      "fullname",
+      "listed",
+      "rowno"
+    ],
+    "Report": [
+      "uid",
+      "name",
+      "url",
+      "evidence"
+    ],
+    "Industry": [
+      "uid",
+      "name"
+    ],
+    "Board": [
+      "uid",
+      "name"
+    ],
+    "City": [
+      "uid",
+      "name"
+    ],
+    "Region": [
+      "uid",
+      "name"
+    ],
+    "Theme": [
+      "uid",
+      "name"
+    ]
+  },
+  "edges": {
+    "IN_SECTOR": [
+      "Company",
+      "Industry"
+    ],
+    "ON_BOARD": [
+      "Company",
+      "Board"
+    ],
+    "LOCATED": [
+      "Company",
+      "City"
+    ],
+    "IN_REGION": [
+      "City",
+      "Region"
+    ],
+    "DISCLOSES": [
+      "Company",
+      "Report"
+    ],
+    "COVERS": [
+      "Report",
+      "Theme"
+    ],
+    "INVOLVES": [
+      "Company",
+      "Theme"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+MATCH (c:Company {uid:"002594"}) RETURN c.name AS company,c.listed AS listed;
+MATCH (c:Company)-[:IN_SECTOR]->(i:Industry) RETURN i.name AS industry,count(c) AS amount;
+MATCH (c:Company)-[:ON_BOARD]->(b:Board) RETURN b.name AS board,count(c) AS amount;
+MATCH (c:Company)-[:INVOLVES]->(t:Theme {uid:"储能"}) RETURN c.name AS company;
+MATCH (c:Company)-[:DISCLOSES]->(d:Report) RETURN c.name AS company,d.url AS url;
+MATCH (c:Company)-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region {uid:"安徽"}) RETURN c.name AS company,l.name AS city;
+MATCH (c:Company {uid:"300750"})-[:DISCLOSES]->(d:Report)-[:COVERS]->(t:Theme) RETURN t.name AS theme,d.evidence AS evidence;
+MATCH (a:Company {uid:"002594"})-[:INVOLVES]->(t:Theme)<-[:INVOLVES]-(b:Company {uid:"300750"}) RETURN t.name AS common;
+MATCH (t:Theme {uid:"储能"})<-[:INVOLVES]-(c:Company)-[:LOCATED]->(l:City)-[:IN_REGION]->(p:Region) RETURN c.name AS company,p.name AS region;
+MATCH (i:Industry)<-[:IN_SECTOR]-(c:Company)-[:INVOLVES]->(t:Theme {uid:"机器人"}) RETURN i.name AS industry,c.name AS company;
+MATCH (b:Board)<-[:ON_BOARD]-(c:Company)-[:DISCLOSES]->(d:Report) RETURN b.name AS board,count(d) AS amount;
+MATCH (a:Theme {uid:"动力电池"})<-[:INVOLVES]-(c:Company)-[:INVOLVES]->(b:Theme {uid:"储能"}) RETURN c.name AS company;

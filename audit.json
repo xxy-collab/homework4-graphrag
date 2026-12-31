@@ -1,0 +1,22 @@
+{
+  "engine": "TuGraph",
+  "nodes": 3242,
+  "edges": 9071,
+  "examples": 12,
+  "passed": 50,
+  "categories": {
+    "基础": 20,
+    "概念": 10,
+    "多跳": 10,
+    "追问": 5,
+    "拒答": 5
+  },
+  "local_matching_fields": [
+    "answer",
+    "refs",
+    "codes",
+    "alerts"
+  ],
+  "local_matching_cases": 50,
+  "median_retrieval_seconds": 0.41
+}
